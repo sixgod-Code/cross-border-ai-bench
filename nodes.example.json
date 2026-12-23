@@ -1,0 +1,33 @@
+{
+  "regions": [
+    "Asia",
+    "Europe",
+    "Americas"
+  ],
+  "nodes": [
+    {
+      "name": "example-node",
+      "region": "Asia",
+      "host": "example.com",
+      "url": "https://example.com/",
+      "protocols": [
+        {
+          "label": "Reality placeholder",
+          "protocol": "Reality"
+        },
+        {
+          "label": "AnyTLS placeholder",
+          "protocol": "AnyTLS"
+        },
+        {
+          "label": "Hysteria2 placeholder",
+          "protocol": "Hysteria2"
+        },
+        {
+          "label": "CF-WS placeholder",
+          "protocol": "CF-WS"
+        }
+      ]
+    }
+  ]
+}

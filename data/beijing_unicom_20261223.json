@@ -1,0 +1,598 @@
+{
+    "timestamp_utc8":  "2026-12-23 19:46:33",
+    "isp_context":  "Beijing Unicom (China Unicom AS4837, evening peak 19:30-19:45 UTC+8, 500M down / 70M up, direct bypass via iKuai)",
+    "direct_probe":  {
+                         "REDACTED-UK-LONDON":  {
+                                              "rtt_ms":  "177.159/180.578/187.963",
+                                              "loss_pct":  "0",
+                                              "trace":  "*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*"
+                                          },
+                         "REDACTED-JP-TOKYO":  {
+                                              "rtt_ms":  "116.152/121.089/122.590",
+                                              "loss_pct":  "12",
+                                              "trace":  "*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*"
+                                          },
+                         "REDACTED-US-SEATTLE":  {
+                                                "rtt_ms":  "182.079/230.616/257.926",
+                                                "loss_pct":  "0",
+                                                "trace":  "*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*"
+                                            },
+                         "REDACTED-GCP-OREGON":  {
+                                              "rtt_ms":  "249.364/266.084/285.872",
+                                              "loss_pct":  "0",
+                                              "trace":  "*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*"
+                                          },
+                         "REDACTED-US-LA":  {
+                                               "rtt_ms":  "236.124/236.409/237.199",
+                                               "loss_pct":  "0",
+                                               "trace":  "*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*"
+                                           },
+                         "REDACTED-SG-SINGAPORE":  {
+                                               "rtt_ms":  "234.269/242.696/250.839",
+                                               "loss_pct":  "12",
+                                               "trace":  "*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*\u003e*"
+                                           }
+                     },
+    "ip_purity":  {
+                      "uk-london":  {
+                                        "scamalytics_risk":  "medium",
+                                        "isp":  "The Constant Company",
+                                        "ip":  "REDACTED-UK-LONDON",
+                                        "city":  "Canary Wharf",
+                                        "scamalytics_score":  "40",
+                                        "asn":  "AS20473 The Constant Company, LLC",
+                                        "hosting":  true,
+                                        "country":  "GB",
+                                        "proxy":  false
+                                    },
+                      "us-seattle":  {
+                                         "scamalytics_risk":  "low",
+                                         "isp":  "The Constant Company",
+                                         "ip":  "REDACTED-US-SEATTLE",
+                                         "city":  "Kent",
+                                         "scamalytics_score":  "0",
+                                         "asn":  "AS20473 The Constant Company, LLC",
+                                         "hosting":  true,
+                                         "country":  "US",
+                                         "proxy":  false
+                                     },
+                      "us-la":  {
+                                    "scamalytics_risk":  "medium",
+                                    "isp":  "The Constant Company",
+                                    "ip":  "REDACTED-US-LA",
+                                    "city":  "Los Angeles",
+                                    "scamalytics_score":  "40",
+                                    "asn":  "AS20473 The Constant Company, LLC",
+                                    "hosting":  true,
+                                    "country":  "US",
+                                    "proxy":  false
+                                },
+                      "jp-tokyo":  {
+                                       "scamalytics_risk":  "low",
+                                       "isp":  "The Constant Company, LLC",
+                                       "ip":  "REDACTED-JP-TOKYO",
+                                       "city":  "Minamishinagawa",
+                                       "scamalytics_score":  "4",
+                                       "asn":  "AS20473 The Constant Company, LLC",
+                                       "hosting":  true,
+                                       "country":  "JP",
+                                       "proxy":  false
+                                   },
+                      "sg-singapore":  {
+                                           "scamalytics_risk":  "low",
+                                           "isp":  "SGP VULTR",
+                                           "ip":  "REDACTED-SG-SINGAPORE",
+                                           "city":  "Singapore",
+                                           "scamalytics_score":  "0",
+                                           "asn":  "AS20473 The Constant Company, LLC",
+                                           "hosting":  true,
+                                           "country":  "SG",
+                                           "proxy":  false
+                                       },
+                      "gcp-oregon":  {
+                                         "scamalytics_risk":  "low",
+                                         "isp":  "Google Ireland Limited",
+                                         "ip":  "REDACTED-GCP-OREGON",
+                                         "city":  "The Dalles",
+                                         "scamalytics_score":  "1",
+                                         "asn":  "AS43515 Google Ireland Limited",
+                                         "hosting":  true,
+                                         "country":  "US",
+                                         "proxy":  false
+                                     }
+                  },
+    "ai_unlock":  {
+                      "uk-london":  {
+                                        "openai":  {
+                                                       "cf_loc":  "loc=GB",
+                                                       "web_http":  "200",
+                                                       "web_blocked":  false,
+                                                       "api_http":  "401",
+                                                       "api_ok":  true
+                                                   },
+                                        "claude":  {
+                                                       "web_http":  "403",
+                                                       "web_blocked":  false,
+                                                       "api_http":  "401",
+                                                       "api_ok":  true
+                                                   },
+                                        "gemini":  {
+                                                       "web_http":  "200",
+                                                       "web_ok":  true,
+                                                       "api_http":  "403",
+                                                       "api_ok":  true
+                                                   },
+                                        "grok_xai":  {
+                                                         "api_http":  "401",
+                                                         "api_ok":  true
+                                                     },
+                                        "github":  {
+                                                       "api_http":  "200"
+                                                   }
+                                    },
+                      "us-seattle":  {
+                                         "openai":  {
+                                                        "cf_loc":  "loc=US",
+                                                        "web_http":  "200",
+                                                        "web_blocked":  false,
+                                                        "api_http":  "401",
+                                                        "api_ok":  true
+                                                    },
+                                         "claude":  {
+                                                        "web_http":  "403",
+                                                        "web_blocked":  false,
+                                                        "api_http":  "401",
+                                                        "api_ok":  true
+                                                    },
+                                         "gemini":  {
+                                                        "web_http":  "200",
+                                                        "web_ok":  true,
+                                                        "api_http":  "403",
+                                                        "api_ok":  true
+                                                    },
+                                         "grok_xai":  {
+                                                          "api_http":  "401",
+                                                          "api_ok":  true
+                                                      },
+                                         "github":  {
+                                                        "api_http":  "200"
+                                                    }
+                                     },
+                      "us-la":  {
+                                    "openai":  {
+                                                   "cf_loc":  "loc=US",
+                                                   "web_http":  "200",
+                                                   "web_blocked":  false,
+                                                   "api_http":  "401",
+                                                   "api_ok":  true
+                                               },
+                                    "claude":  {
+                                                   "web_http":  "403",
+                                                   "web_blocked":  false,
+                                                   "api_http":  "401",
+                                                   "api_ok":  true
+                                               },
+                                    "gemini":  {
+                                                   "web_http":  "200",
+                                                   "web_ok":  true,
+                                                   "api_http":  "403",
+                                                   "api_ok":  true
+                                               },
+                                    "grok_xai":  {
+                                                     "api_http":  "401",
+                                                     "api_ok":  true
+                                                 },
+                                    "github":  {
+                                                   "api_http":  "200"
+                                               }
+                                },
+                      "jp-tokyo":  {
+                                       "openai":  {
+                                                      "cf_loc":  "loc=JP",
+                                                      "web_http":  "200",
+                                                      "web_blocked":  false,
+                                                      "api_http":  "401",
+                                                      "api_ok":  true
+                                                  },
+                                       "claude":  {
+                                                      "web_http":  "403",
+                                                      "web_blocked":  false,
+                                                      "api_http":  "401",
+                                                      "api_ok":  true
+                                                  },
+                                       "gemini":  {
+                                                      "web_http":  "200",
+                                                      "web_ok":  true,
+                                                      "api_http":  "403",
+                                                      "api_ok":  true
+                                                  },
+                                       "grok_xai":  {
+                                                        "api_http":  "401",
+                                                        "api_ok":  true
+                                                    },
+                                       "github":  {
+                                                      "api_http":  "200"
+                                                  }
+                                   },
+                      "sg-singapore":  {
+                                           "openai":  {
+                                                          "cf_loc":  "loc=SG",
+                                                          "web_http":  "200",
+                                                          "web_blocked":  false,
+                                                          "api_http":  "401",
+                                                          "api_ok":  true
+                                                      },
+                                           "claude":  {
+                                                          "web_http":  "403",
+                                                          "web_blocked":  false,
+                                                          "api_http":  "401",
+                                                          "api_ok":  true
+                                                      },
+                                           "gemini":  {
+                                                          "web_http":  "200",
+                                                          "web_ok":  true,
+                                                          "api_http":  "403",
+                                                          "api_ok":  true
+                                                      },
+                                           "grok_xai":  {
+                                                            "api_http":  "401",
+                                                            "api_ok":  true
+                                                        },
+                                           "github":  {
+                                                          "api_http":  "200"
+                                                      }
+                                       },
+                      "gcp-oregon":  {
+                                         "openai":  {
+                                                        "cf_loc":  "loc=US",
+                                                        "web_http":  "200",
+                                                        "web_blocked":  false,
+                                                        "api_http":  "401",
+                                                        "api_ok":  true
+                                                    },
+                                         "claude":  {
+                                                        "web_http":  "403",
+                                                        "web_blocked":  false,
+                                                        "api_http":  "401",
+                                                        "api_ok":  true
+                                                    },
+                                         "gemini":  {
+                                                        "web_http":  "200",
+                                                        "web_ok":  true,
+                                                        "api_http":  "403",
+                                                        "api_ok":  true
+                                                    },
+                                         "grok_xai":  {
+                                                          "api_http":  "401",
+                                                          "api_ok":  true
+                                                      },
+                                         "github":  {
+                                                        "api_http":  "200"
+                                                    }
+                                     }
+                  },
+    "protocol_benchmarks":  [
+                                {
+                                    "node":  "jp-tokyo",
+                                    "label":  "JP Tokyo",
+                                    "ip":  "REDACTED-JP-TOKYO",
+                                    "protocol":  "Reality",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-JP-TOKYO",
+                                    "google_ttfb_ms":  872.5,
+                                    "openai_ttfb_ms":  769.1,
+                                    "down_mbps":  10.81,
+                                    "down_bytes":  13517259,
+                                    "up_mbps":  5.1,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "jp-tokyo",
+                                    "label":  "JP Tokyo",
+                                    "ip":  "REDACTED-JP-TOKYO",
+                                    "protocol":  "AnyTLS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-JP-TOKYO",
+                                    "google_ttfb_ms":  422.2,
+                                    "openai_ttfb_ms":  547.2,
+                                    "down_mbps":  68.39,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  6.56,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "jp-tokyo",
+                                    "label":  "JP Tokyo",
+                                    "ip":  "REDACTED-JP-TOKYO",
+                                    "protocol":  "Hysteria2",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-JP-TOKYO",
+                                    "google_ttfb_ms":  428.5,
+                                    "openai_ttfb_ms":  624,
+                                    "down_mbps":  96.31,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  36.85,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "jp-tokyo",
+                                    "label":  "JP Tokyo",
+                                    "ip":  "REDACTED-JP-TOKYO",
+                                    "protocol":  "CF-WS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-JP-TOKYO",
+                                    "google_ttfb_ms":  4708.6,
+                                    "openai_ttfb_ms":  null,
+                                    "down_mbps":  0,
+                                    "down_bytes":  0,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "sg-singapore",
+                                    "label":  "SG Singapore",
+                                    "ip":  "REDACTED-SG-SINGAPORE",
+                                    "protocol":  "Reality",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-SG-SINGAPORE",
+                                    "google_ttfb_ms":  1379.5,
+                                    "openai_ttfb_ms":  3201.1,
+                                    "down_mbps":  36.45,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "sg-singapore",
+                                    "label":  "SG Singapore",
+                                    "ip":  "REDACTED-SG-SINGAPORE",
+                                    "protocol":  "AnyTLS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-SG-SINGAPORE",
+                                    "google_ttfb_ms":  767.2,
+                                    "openai_ttfb_ms":  1006.2,
+                                    "down_mbps":  34.19,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "sg-singapore",
+                                    "label":  "SG Singapore",
+                                    "ip":  "REDACTED-SG-SINGAPORE",
+                                    "protocol":  "Hysteria2",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-SG-SINGAPORE",
+                                    "google_ttfb_ms":  594.5,
+                                    "openai_ttfb_ms":  814.5,
+                                    "down_mbps":  97.37,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  28.45,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "sg-singapore",
+                                    "label":  "SG Singapore",
+                                    "ip":  "REDACTED-SG-SINGAPORE",
+                                    "protocol":  "CF-WS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-SG-SINGAPORE",
+                                    "google_ttfb_ms":  null,
+                                    "openai_ttfb_ms":  null,
+                                    "down_mbps":  0,
+                                    "down_bytes":  0,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "uk-london",
+                                    "label":  "UK London",
+                                    "ip":  "REDACTED-UK-LONDON",
+                                    "protocol":  "Reality",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-UK-LONDON",
+                                    "google_ttfb_ms":  1046.2,
+                                    "openai_ttfb_ms":  1398.3,
+                                    "down_mbps":  26.92,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  4.6,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "uk-london",
+                                    "label":  "UK London",
+                                    "ip":  "REDACTED-UK-LONDON",
+                                    "protocol":  "AnyTLS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-UK-LONDON",
+                                    "google_ttfb_ms":  607.7,
+                                    "openai_ttfb_ms":  775.3,
+                                    "down_mbps":  59.52,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "uk-london",
+                                    "label":  "UK London",
+                                    "ip":  "REDACTED-UK-LONDON",
+                                    "protocol":  "Hysteria2",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-UK-LONDON",
+                                    "google_ttfb_ms":  644.2,
+                                    "openai_ttfb_ms":  804.2,
+                                    "down_mbps":  116.22,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  24.59,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "uk-london",
+                                    "label":  "UK London",
+                                    "ip":  "REDACTED-UK-LONDON",
+                                    "protocol":  "CF-WS",
+                                    "ok":  false,
+                                    "exit_ip":  "",
+                                    "google_ttfb_ms":  null,
+                                    "openai_ttfb_ms":  null,
+                                    "down_mbps":  0,
+                                    "down_bytes":  0,
+                                    "up_mbps":  null,
+                                    "error":  "connect_timeout_evening_peak"
+                                },
+                                {
+                                    "node":  "us-seattle",
+                                    "label":  "US Seattle",
+                                    "ip":  "REDACTED-US-SEATTLE",
+                                    "protocol":  "Reality",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-US-SEATTLE",
+                                    "google_ttfb_ms":  1332.2,
+                                    "openai_ttfb_ms":  1553.1,
+                                    "down_mbps":  38.16,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "us-seattle",
+                                    "label":  "US Seattle",
+                                    "ip":  "REDACTED-US-SEATTLE",
+                                    "protocol":  "AnyTLS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-US-SEATTLE",
+                                    "google_ttfb_ms":  709.9,
+                                    "openai_ttfb_ms":  751.9,
+                                    "down_mbps":  46.87,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "us-seattle",
+                                    "label":  "US Seattle",
+                                    "ip":  "REDACTED-US-SEATTLE",
+                                    "protocol":  "Hysteria2",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-US-SEATTLE",
+                                    "google_ttfb_ms":  731.9,
+                                    "openai_ttfb_ms":  762.1,
+                                    "down_mbps":  99.93,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  20.69,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "us-seattle",
+                                    "label":  "US Seattle",
+                                    "ip":  "REDACTED-US-SEATTLE",
+                                    "protocol":  "CF-WS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-US-SEATTLE",
+                                    "google_ttfb_ms":  5765.7,
+                                    "openai_ttfb_ms":  5460.5,
+                                    "down_mbps":  0,
+                                    "down_bytes":  0,
+                                    "up_mbps":  0,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "us-la",
+                                    "label":  "US LA",
+                                    "ip":  "REDACTED-US-LA",
+                                    "protocol":  "Reality",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-US-LA",
+                                    "google_ttfb_ms":  1344.3,
+                                    "openai_ttfb_ms":  1460,
+                                    "down_mbps":  10.68,
+                                    "down_bytes":  13347565,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "us-la",
+                                    "label":  "US LA",
+                                    "ip":  "REDACTED-US-LA",
+                                    "protocol":  "AnyTLS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-US-LA",
+                                    "google_ttfb_ms":  748.5,
+                                    "openai_ttfb_ms":  777.5,
+                                    "down_mbps":  59.63,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "us-la",
+                                    "label":  "US LA",
+                                    "ip":  "REDACTED-US-LA",
+                                    "protocol":  "Hysteria2",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-US-LA",
+                                    "google_ttfb_ms":  737.4,
+                                    "openai_ttfb_ms":  774.2,
+                                    "down_mbps":  101.19,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  24.48,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "us-la",
+                                    "label":  "US LA",
+                                    "ip":  "REDACTED-US-LA",
+                                    "protocol":  "CF-WS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-US-LA",
+                                    "google_ttfb_ms":  2226.8,
+                                    "openai_ttfb_ms":  2061.9,
+                                    "down_mbps":  36.95,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "gcp-oregon",
+                                    "label":  "GCP Oregon",
+                                    "ip":  "REDACTED-GCP-OREGON",
+                                    "protocol":  "Reality",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-GCP-OREGON",
+                                    "google_ttfb_ms":  1686.2,
+                                    "openai_ttfb_ms":  2058,
+                                    "down_mbps":  13.11,
+                                    "down_bytes":  16391452,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "gcp-oregon",
+                                    "label":  "GCP Oregon",
+                                    "ip":  "REDACTED-GCP-OREGON",
+                                    "protocol":  "AnyTLS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-GCP-OREGON",
+                                    "google_ttfb_ms":  1193.3,
+                                    "openai_ttfb_ms":  937.4,
+                                    "down_mbps":  25.65,
+                                    "down_bytes":  25000000,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                },
+                                {
+                                    "node":  "gcp-oregon",
+                                    "label":  "GCP Oregon",
+                                    "ip":  "REDACTED-GCP-OREGON",
+                                    "protocol":  "CF-WS",
+                                    "ok":  true,
+                                    "exit_ip":  "REDACTED-GCP-OREGON",
+                                    "google_ttfb_ms":  7564.2,
+                                    "openai_ttfb_ms":  2474.4,
+                                    "down_mbps":  0.01,
+                                    "down_bytes":  9406,
+                                    "up_mbps":  4.19,
+                                    "error":  ""
+                                }
+                            ]
+}

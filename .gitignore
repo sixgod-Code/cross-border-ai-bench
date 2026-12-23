@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+nodes.json
+results.jsonl
+*.local.json
+.env
+.DS_Store
