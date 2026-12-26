@@ -1,4 +1,4 @@
- # Cross-Border AI & Multi-Protocol Proxy Benchmark Suite
+# Cross-Border AI & Multi-Protocol Proxy Benchmark Suite
 
 **A 72-hour benchmark suite and interactive dashboard for comparing cross-border proxy performance and AI-service connectivity.**  
 **一套用于比较跨境代理性能与 AI 服务连通性的 72 小时基准测试工具及交互式仪表盘。**
